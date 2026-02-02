@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tangeroise AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0b0f1a;color:#fff}
+    header{padding:40px;text-align:center;background:linear-gradient(135deg,#0d47ff,#00c6ff)}
+    header h1{font-size:3rem;font-weight:700}
+    header p{opacity:.9;margin-top:10px}
+
+    section{padding:80px 10%}
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .hero img{width:100%;border-radius:20px;box-shadow:0 0 40px rgba(0,198,255,.4)}
+
+    .btn{display:inline-block;margin-top:20px;padding:14px 30px;border-radius:30px;background:#00c6ff;color:#000;font-weight:600;text-decoration:none}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+    .card{background:#12182b;padding:30px;border-radius:20px;box-shadow:0 0 20px rgba(0,0,0,.4)}
+    .card img{width:100%;border-radius:15px;margin-bottom:15px}
+    .card h3{margin-bottom:10px}
+
+    footer{text-align:center;padding:30px;background:#050814;opacity:.7}
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      header h1{font-size:2.2rem}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tangeroise AI</h1>
+  <p>Intelligence artificielle • Innovation • Futur</p>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Une plateforme IA moderne</h2>
+    <p>Un site inspiré du design que tu as envoyé, avec un style professionnel, futuriste et épuré.</p>
+    <a href="#" class="btn">Commencer</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" alt="AI illustration">
+</section>
+
+<section>
+  <h2 style="text-align:center;margin-bottom:50px">Nos fonctionnalités</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" />
+      <h3>Assistant IA</h3>
+      <p>Une intelligence artificielle pour t'aider à apprendre, créer et comprendre.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" />
+      <h3>Sécurité & performance</h3>
+      <p>Un système rapide, sécurisé et optimisé pour tous les appareils.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72" />
+      <h3>Design futuriste</h3>
+      <p>Inspiré des plateformes IA modernes comme Ready AI.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Tangeroise AI — Tous droits réservés
+</footer>
+
+</body>
+</html>
